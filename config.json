@@ -1,0 +1,21 @@
+{
+  "twitch": {
+    "server": "irc.chat.twitch.tv",
+    "port": 6667,
+    "username": "your_username",
+    "oauth_token": "oauth:xxxxxxxxxxxxxxxxxxxx",
+    "channel": "your_channel"
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "base_frequency": 800,
+    "pitch_random_min": 0.88,
+    "pitch_random_max": 1.12,
+    "max_concurrent_voices": 10,
+    "block_duration_ms": 20
+  },
+  "mecab": {
+    "rcfile": "",
+    "dicdir": ""
+  }
+}
